@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "d02986fd29be0200303b1228",
+  "owner": "fcak4dfp",
+  "repo": "page-7e4441d6aa3b2e5ebc89580d",
+  "title": "大麦加速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7e4441d6aa3b2e5ebc89580d",
+      "a": "大麦加速",
+      "b": "2027最新官网",
+      "entity": "大麦加速",
+      "brand": "大麦加速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "317c2f931242345d89b886c7e92e9c1f0edb4deb4223f6310c23654ce9ec540c",
+      "content": {
+        "primary_entity": "大麦加速",
+        "keyword1": "大麦加速",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同系统选对应客户端，导入订阅即可使用。",
+          "AI_CLIENTS_TITLE": "客户端与设备搭配",
+          "AI_CLOSING_TEXT": "选好套餐，按设备类型完成订阅导入就能开始。",
+          "AI_CLOSING_TITLE": "开始配置大麦加速",
+          "AI_DESCRIPTION": "，大麦加速提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 到 1000GB 流量与 3 至 20 台设备同时在线，移动端、桌面端可按客户端文档导入订阅使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个方向挑选更顺手。",
+          "AI_FEATURES_TITLE": "按需选择订阅",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，轻度浏览与基础流媒体够用。",
+          "AI_FEATURE_TEXT_2": "旗舰版含 IPLC 专线与 5 台设备，适合游戏和全节点流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版 1000GB、20 台设备并支持定制路由，多人协作更从容。",
+          "AI_FEATURE_TITLE_1": "入门需求",
+          "AI_FEATURE_TITLE_2": "进阶体验",
+          "AI_FEATURE_TITLE_3": "多人共享",
+          "AI_GUIDE_INTRO": "选定套餐后，按设备类型完成客户端配置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "大麦加速提供基础版、旗舰版和团队版三档订阅，流量从每月 100GB 到 1000GB，可同时在线设备 3 到 20 台，按客户端说明导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "大麦加速多档订阅轻松选",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "流量设备按需匹配",
+          "AI_HIGHLIGHT_3": "订阅导入步骤清晰",
+          "AI_PLANS_INTRO": "对比流量、设备数与线路，挑出合适的一档。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据流量和设备数量，在大麦加速三档订阅中确定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数、流量与线路适配说明。",
+          "AI_STEP_TEXT_3": "打开对应客户端，按文档导入订阅并连接使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "大麦加速订阅指南",
+          "AI_FAQ_ANSWER_1": "基础版适合一到三人小范围使用，旗舰版适合多设备家庭或对游戏延迟敏感的场景，团队版适合小型团队共享。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线，按需要选择对应档位即可。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算，例如基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用建议直接选年付。",
+          "AI_FAQ_ANSWER_4": "大麦加速提供 Windows、macOS、Android、iOS 等常见客户端，路由器可通过插件配置，具体以对应客户端文档为准。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化与 7x24 优先工单支持，团队版提供 VIP 高带宽节点与专属客户经理服务。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版怎么选？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "支持哪些客户端？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版多了哪些权益？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yfrw1gv9euqdmy4g.com",
+    "host": "xn--yfrw1gv9euqdmy4g.com"
+  },
+  "file_hashes": {
+    "index.html": "4078f6e191892989f7b4fa889afd0b17dfd45422523d300663eca142378ea735",
+    "sitemap.xml": "aad237491d3b7ff5232c6c8089dc57b14554fc4a9881bdb184f839575f3b31c1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "47f5d03132b6ad42ff5f75c2d705eedf189734b7b49e370d249b69c4fcca172c",
+    "robots.txt": "afeac0d7fa56076255796753d53815752cb69a8be4db4ea8d80a494e83ec387d",
+    "1fbd70c95fadcaec16e65383c03cfcbc.txt": "c33ee580ed817e29441de9137f4a7b6935b1165fd2d0f97ce0c2d54ebc40f010"
+  },
+  "revision": "4110641b7e2662179070d4694d888f4dece1f696454b4d5f68795ad1ae88825a"
+}
